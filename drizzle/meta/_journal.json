@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1773475060261,
+      "tag": "0000_fair_excalibur",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1773475207687,
+      "tag": "0001_typical_drax",
+      "breakpoints": true
+    }
+  ]
+}

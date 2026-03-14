@@ -1,6 +1,17 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { auth } from "#/lib/auth";
+import { createFileRoute } from "@tanstack/react-router";
+import { getRequestHeaders } from "@tanstack/react-start/server";
 
-export const Route = createFileRoute('/')({ component: App })
+export const Route = createFileRoute("/")({
+  beforeLoad: async () => {
+    const { role } = await auth.api.getActiveMemberRole({
+      headers: await getRequestHeaders(),
+    });
+
+    return role === "owner";
+  },
+  component: App,
+});
 
 function App() {
   return (
